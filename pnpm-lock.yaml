@@ -16,6 +16,9 @@ importers:
       '@fcknews/contract':
         specifier: workspace:*
         version: link:../../packages/contract
+      '@fcknews/ine':
+        specifier: workspace:*
+        version: link:../../packages/ine
       fastify:
         specifier: ^5.2.0
         version: 5.12.9
@@ -62,6 +65,25 @@ importers:
 
   packages/contract:
     dependencies:
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+    devDependencies:
+      '@types/node':
+        specifier: ^24.0.0
+        version: 24.19.5
+      typescript:
+        specifier: ^5.7.0
+        version: 5.9.3
+      vitest:
+        specifier: ^3.0.0
+        version: 3.2.7(@types/node@24.19.5)(tsx@4.23.15)
+
+  packages/ine:
+    dependencies:
+      '@fcknews/contract':
+        specifier: workspace:*
+        version: link:../contract
       zod:
         specifier: ^3.24.0
         version: 3.25.76

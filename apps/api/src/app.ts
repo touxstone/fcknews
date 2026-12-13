@@ -1,11 +1,32 @@
+import { fileURLToPath } from 'node:url';
 import cors from '@fastify/cors';
-import { CONTRACT_VERSION } from '@fcknews/contract';
+import { CONTRACT_VERSION, type ResultSet } from '@fcknews/contract';
+import { FixtureClient, HttpIneClient, IneAdapter, IneError } from '@fcknews/ine';
 import Fastify, { type FastifyInstance } from 'fastify';
 import { ZodError } from 'zod';
+
+export interface QueryAdapter {
+  query(input: unknown): Promise<ResultSet>;
+}
 
 export interface BuildOptions {
   logger?: boolean;
   now?: () => Date;
+  adapter?: QueryAdapter;
+}
+
+function createAdapter(): QueryAdapter {
+  if ((process.env.INE_MODE ?? 'fixture') === 'live') {
+    return new IneAdapter({
+      client: new HttpIneClient(),
+      clock: () => new Date().toISOString(),
+    });
+  }
+  const manifest =
+    process.env.INE_FIXTURES ??
+    fileURLToPath(new URL('../../../pr0/fixtures/manifest.json', import.meta.url));
+  const client = new FixtureClient(manifest);
+  return new IneAdapter({ client, clock: () => client.recordedAt });
 }
 
 const SOURCE = {
@@ -49,6 +70,8 @@ function problem(status: number, code: string, detail: string, extra: Record<str
 export function buildApp(options: BuildOptions = {}): FastifyInstance {
   const app = Fastify({ logger: options.logger ?? false });
   const now = options.now ?? (() => new Date());
+  let adapter = options.adapter;
+  const getAdapter = (): QueryAdapter => (adapter ??= createAdapter());
 
   app.register(cors, { origin: true });
 
@@ -66,6 +89,8 @@ export function buildApp(options: BuildOptions = {}): FastifyInstance {
     sources: [SOURCE],
   }));
 
+  app.post('/v0/query', async (request) => getAdapter().query(request.body));
+
   app.setNotFoundHandler((request, reply) => {
     reply
       .status(404)
@@ -74,6 +99,13 @@ export function buildApp(options: BuildOptions = {}): FastifyInstance {
   });
 
   app.setErrorHandler((error, request, reply) => {
+    if (error instanceof IneError) {
+      reply
+        .status(error.status)
+        .header('content-type', 'application/problem+json')
+        .send(problem(error.status, error.code, error.message));
+      return;
+    }
     if (error instanceof ZodError) {
       reply
         .status(400)
