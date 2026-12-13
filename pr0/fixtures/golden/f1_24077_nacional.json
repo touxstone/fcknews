@@ -1,0 +1,3071 @@
+{
+  "contract": "0.1",
+  "queryHash": "948196fd101f0757aca4a0378a784279f2d0314087affc741ebb7af9ac7221ca",
+  "status": "complete",
+  "source": {
+    "id": "ine",
+    "name": "Instituto Nacional de Estadística",
+    "url": "https://www.ine.es/"
+  },
+  "table": {
+    "id": "24077",
+    "title": "Índice general nacional. Series desde enero de 1961",
+    "operationId": "25"
+  },
+  "series": [
+    {
+      "seriesId": "IPC290751",
+      "label": "Nacional. Índice general. Índice.",
+      "unit": {
+        "code": "133",
+        "label": "Índice",
+        "symbol": null
+      },
+      "scale": 1.0,
+      "decimals": 3,
+      "dimensions": [
+        {
+          "variableId": "349",
+          "variable": "Total Nacional",
+          "valueId": "16473",
+          "value": "Nacional"
+        },
+        {
+          "variableId": "762",
+          "variable": "Grupo COICOP",
+          "valueId": "304092",
+          "value": "Índice general"
+        },
+        {
+          "variableId": "3",
+          "variable": "Tipo de dato",
+          "valueId": "83",
+          "value": "Índice"
+        }
+      ],
+      "observations": [
+        {
+          "period": {
+            "year": 2002,
+            "code": "1",
+            "label": "2002-01",
+            "start": "2002-01-01"
+          },
+          "value": 58.717,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "2",
+            "label": "2002-02",
+            "start": "2002-02-01"
+          },
+          "value": 58.768,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "3",
+            "label": "2002-03",
+            "start": "2002-03-01"
+          },
+          "value": 59.253,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "4",
+            "label": "2002-04",
+            "start": "2002-04-01"
+          },
+          "value": 60.058,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "5",
+            "label": "2002-05",
+            "start": "2002-05-01"
+          },
+          "value": 60.274,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "6",
+            "label": "2002-06",
+            "start": "2002-06-01"
+          },
+          "value": 60.277,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "7",
+            "label": "2002-07",
+            "start": "2002-07-01"
+          },
+          "value": 59.858,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "8",
+            "label": "2002-08",
+            "start": "2002-08-01"
+          },
+          "value": 60.03,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "9",
+            "label": "2002-09",
+            "start": "2002-09-01"
+          },
+          "value": 60.255,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "10",
+            "label": "2002-10",
+            "start": "2002-10-01"
+          },
+          "value": 60.851,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "11",
+            "label": "2002-11",
+            "start": "2002-11-01"
+          },
+          "value": 60.946,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2002,
+            "code": "12",
+            "label": "2002-12",
+            "start": "2002-12-01"
+          },
+          "value": 61.148,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "1",
+            "label": "2003-01",
+            "start": "2003-01-01"
+          },
+          "value": 60.896,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "2",
+            "label": "2003-02",
+            "start": "2003-02-01"
+          },
+          "value": 61.026,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "3",
+            "label": "2003-03",
+            "start": "2003-03-01"
+          },
+          "value": 61.449,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "4",
+            "label": "2003-04",
+            "start": "2003-04-01"
+          },
+          "value": 61.949,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "5",
+            "label": "2003-05",
+            "start": "2003-05-01"
+          },
+          "value": 61.892,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "6",
+            "label": "2003-06",
+            "start": "2003-06-01"
+          },
+          "value": 61.933,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "7",
+            "label": "2003-07",
+            "start": "2003-07-01"
+          },
+          "value": 61.545,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "8",
+            "label": "2003-08",
+            "start": "2003-08-01"
+          },
+          "value": 61.827,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "9",
+            "label": "2003-09",
+            "start": "2003-09-01"
+          },
+          "value": 62.011,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "10",
+            "label": "2003-10",
+            "start": "2003-10-01"
+          },
+          "value": 62.429,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "11",
+            "label": "2003-11",
+            "start": "2003-11-01"
+          },
+          "value": 62.633,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2003,
+            "code": "12",
+            "label": "2003-12",
+            "start": "2003-12-01"
+          },
+          "value": 62.74,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "1",
+            "label": "2004-01",
+            "start": "2004-01-01"
+          },
+          "value": 62.3,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "2",
+            "label": "2004-02",
+            "start": "2004-02-01"
+          },
+          "value": 62.329,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "3",
+            "label": "2004-03",
+            "start": "2004-03-01"
+          },
+          "value": 62.764,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "4",
+            "label": "2004-04",
+            "start": "2004-04-01"
+          },
+          "value": 63.623,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "5",
+            "label": "2004-05",
+            "start": "2004-05-01"
+          },
+          "value": 63.999,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "6",
+            "label": "2004-06",
+            "start": "2004-06-01"
+          },
+          "value": 64.1,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "7",
+            "label": "2004-07",
+            "start": "2004-07-01"
+          },
+          "value": 63.614,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "8",
+            "label": "2004-08",
+            "start": "2004-08-01"
+          },
+          "value": 63.895,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "9",
+            "label": "2004-09",
+            "start": "2004-09-01"
+          },
+          "value": 64.009,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "10",
+            "label": "2004-10",
+            "start": "2004-10-01"
+          },
+          "value": 64.667,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "11",
+            "label": "2004-11",
+            "start": "2004-11-01"
+          },
+          "value": 64.828,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2004,
+            "code": "12",
+            "label": "2004-12",
+            "start": "2004-12-01"
+          },
+          "value": 64.765,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "1",
+            "label": "2005-01",
+            "start": "2005-01-01"
+          },
+          "value": 64.219,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "2",
+            "label": "2005-02",
+            "start": "2005-02-01"
+          },
+          "value": 64.386,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "3",
+            "label": "2005-03",
+            "start": "2005-03-01"
+          },
+          "value": 64.895,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "4",
+            "label": "2005-04",
+            "start": "2005-04-01"
+          },
+          "value": 65.83,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "5",
+            "label": "2005-05",
+            "start": "2005-05-01"
+          },
+          "value": 65.956,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "6",
+            "label": "2005-06",
+            "start": "2005-06-01"
+          },
+          "value": 66.11,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "7",
+            "label": "2005-07",
+            "start": "2005-07-01"
+          },
+          "value": 65.705,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "8",
+            "label": "2005-08",
+            "start": "2005-08-01"
+          },
+          "value": 65.994,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "9",
+            "label": "2005-09",
+            "start": "2005-09-01"
+          },
+          "value": 66.399,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "10",
+            "label": "2005-10",
+            "start": "2005-10-01"
+          },
+          "value": 66.939,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "11",
+            "label": "2005-11",
+            "start": "2005-11-01"
+          },
+          "value": 67.04,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2005,
+            "code": "12",
+            "label": "2005-12",
+            "start": "2005-12-01"
+          },
+          "value": 67.184,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "1",
+            "label": "2006-01",
+            "start": "2006-01-01"
+          },
+          "value": 66.912,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "2",
+            "label": "2006-02",
+            "start": "2006-02-01"
+          },
+          "value": 66.944,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "3",
+            "label": "2006-03",
+            "start": "2006-03-01"
+          },
+          "value": 67.418,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "4",
+            "label": "2006-04",
+            "start": "2006-04-01"
+          },
+          "value": 68.369,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "5",
+            "label": "2006-05",
+            "start": "2006-05-01"
+          },
+          "value": 68.615,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "6",
+            "label": "2006-06",
+            "start": "2006-06-01"
+          },
+          "value": 68.719,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "7",
+            "label": "2006-07",
+            "start": "2006-07-01"
+          },
+          "value": 68.31,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "8",
+            "label": "2006-08",
+            "start": "2006-08-01"
+          },
+          "value": 68.45,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "9",
+            "label": "2006-09",
+            "start": "2006-09-01"
+          },
+          "value": 68.337,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "10",
+            "label": "2006-10",
+            "start": "2006-10-01"
+          },
+          "value": 68.618,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "11",
+            "label": "2006-11",
+            "start": "2006-11-01"
+          },
+          "value": 68.787,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2006,
+            "code": "12",
+            "label": "2006-12",
+            "start": "2006-12-01"
+          },
+          "value": 68.976,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "1",
+            "label": "2007-01",
+            "start": "2007-01-01"
+          },
+          "value": 68.512,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "2",
+            "label": "2007-02",
+            "start": "2007-02-01"
+          },
+          "value": 68.559,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "3",
+            "label": "2007-03",
+            "start": "2007-03-01"
+          },
+          "value": 69.079,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "4",
+            "label": "2007-04",
+            "start": "2007-04-01"
+          },
+          "value": 70.033,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "5",
+            "label": "2007-05",
+            "start": "2007-05-01"
+          },
+          "value": 70.225,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "6",
+            "label": "2007-06",
+            "start": "2007-06-01"
+          },
+          "value": 70.354,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "7",
+            "label": "2007-07",
+            "start": "2007-07-01"
+          },
+          "value": 69.843,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "8",
+            "label": "2007-08",
+            "start": "2007-08-01"
+          },
+          "value": 69.938,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "9",
+            "label": "2007-09",
+            "start": "2007-09-01"
+          },
+          "value": 70.168,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "10",
+            "label": "2007-10",
+            "start": "2007-10-01"
+          },
+          "value": 71.077,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "11",
+            "label": "2007-11",
+            "start": "2007-11-01"
+          },
+          "value": 71.587,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2007,
+            "code": "12",
+            "label": "2007-12",
+            "start": "2007-12-01"
+          },
+          "value": 71.887,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "1",
+            "label": "2008-01",
+            "start": "2008-01-01"
+          },
+          "value": 71.442,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "2",
+            "label": "2008-02",
+            "start": "2008-02-01"
+          },
+          "value": 71.553,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "3",
+            "label": "2008-03",
+            "start": "2008-03-01"
+          },
+          "value": 72.188,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "4",
+            "label": "2008-04",
+            "start": "2008-04-01"
+          },
+          "value": 72.965,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "5",
+            "label": "2008-05",
+            "start": "2008-05-01"
+          },
+          "value": 73.458,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "6",
+            "label": "2008-06",
+            "start": "2008-06-01"
+          },
+          "value": 73.881,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "7",
+            "label": "2008-07",
+            "start": "2008-07-01"
+          },
+          "value": 73.526,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "8",
+            "label": "2008-08",
+            "start": "2008-08-01"
+          },
+          "value": 73.368,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "9",
+            "label": "2008-09",
+            "start": "2008-09-01"
+          },
+          "value": 73.353,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "10",
+            "label": "2008-10",
+            "start": "2008-10-01"
+          },
+          "value": 73.605,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "11",
+            "label": "2008-11",
+            "start": "2008-11-01"
+          },
+          "value": 73.293,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2008,
+            "code": "12",
+            "label": "2008-12",
+            "start": "2008-12-01"
+          },
+          "value": 72.917,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "1",
+            "label": "2009-01",
+            "start": "2009-01-01"
+          },
+          "value": 72.018,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "2",
+            "label": "2009-02",
+            "start": "2009-02-01"
+          },
+          "value": 72.026,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "3",
+            "label": "2009-03",
+            "start": "2009-03-01"
+          },
+          "value": 72.144,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "4",
+            "label": "2009-04",
+            "start": "2009-04-01"
+          },
+          "value": 72.849,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "5",
+            "label": "2009-05",
+            "start": "2009-05-01"
+          },
+          "value": 72.823,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "6",
+            "label": "2009-06",
+            "start": "2009-06-01"
+          },
+          "value": 73.144,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "7",
+            "label": "2009-07",
+            "start": "2009-07-01"
+          },
+          "value": 72.52,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "8",
+            "label": "2009-08",
+            "start": "2009-08-01"
+          },
+          "value": 72.773,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "9",
+            "label": "2009-09",
+            "start": "2009-09-01"
+          },
+          "value": 72.601,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "10",
+            "label": "2009-10",
+            "start": "2009-10-01"
+          },
+          "value": 73.119,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "11",
+            "label": "2009-11",
+            "start": "2009-11-01"
+          },
+          "value": 73.515,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2009,
+            "code": "12",
+            "label": "2009-12",
+            "start": "2009-12-01"
+          },
+          "value": 73.496,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "1",
+            "label": "2010-01",
+            "start": "2010-01-01"
+          },
+          "value": 72.759,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "2",
+            "label": "2010-02",
+            "start": "2010-02-01"
+          },
+          "value": 72.627,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "3",
+            "label": "2010-03",
+            "start": "2010-03-01"
+          },
+          "value": 73.165,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "4",
+            "label": "2010-04",
+            "start": "2010-04-01"
+          },
+          "value": 73.944,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "5",
+            "label": "2010-05",
+            "start": "2010-05-01"
+          },
+          "value": 74.109,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "6",
+            "label": "2010-06",
+            "start": "2010-06-01"
+          },
+          "value": 74.241,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "7",
+            "label": "2010-07",
+            "start": "2010-07-01"
+          },
+          "value": 73.909,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "8",
+            "label": "2010-08",
+            "start": "2010-08-01"
+          },
+          "value": 74.095,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "9",
+            "label": "2010-09",
+            "start": "2010-09-01"
+          },
+          "value": 74.146,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "10",
+            "label": "2010-10",
+            "start": "2010-10-01"
+          },
+          "value": 74.824,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "11",
+            "label": "2010-11",
+            "start": "2010-11-01"
+          },
+          "value": 75.23,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2010,
+            "code": "12",
+            "label": "2010-12",
+            "start": "2010-12-01"
+          },
+          "value": 75.692,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "1",
+            "label": "2011-01",
+            "start": "2011-01-01"
+          },
+          "value": 75.138,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "2",
+            "label": "2011-02",
+            "start": "2011-02-01"
+          },
+          "value": 75.234,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "3",
+            "label": "2011-03",
+            "start": "2011-03-01"
+          },
+          "value": 75.796,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "4",
+            "label": "2011-04",
+            "start": "2011-04-01"
+          },
+          "value": 76.739,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "5",
+            "label": "2011-05",
+            "start": "2011-05-01"
+          },
+          "value": 76.714,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "6",
+            "label": "2011-06",
+            "start": "2011-06-01"
+          },
+          "value": 76.606,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "7",
+            "label": "2011-07",
+            "start": "2011-07-01"
+          },
+          "value": 76.194,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "8",
+            "label": "2011-08",
+            "start": "2011-08-01"
+          },
+          "value": 76.289,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "9",
+            "label": "2011-09",
+            "start": "2011-09-01"
+          },
+          "value": 76.475,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "10",
+            "label": "2011-10",
+            "start": "2011-10-01"
+          },
+          "value": 77.078,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "11",
+            "label": "2011-11",
+            "start": "2011-11-01"
+          },
+          "value": 77.391,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2011,
+            "code": "12",
+            "label": "2011-12",
+            "start": "2011-12-01"
+          },
+          "value": 77.492,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "1",
+            "label": "2012-01",
+            "start": "2012-01-01"
+          },
+          "value": 76.639,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "2",
+            "label": "2012-02",
+            "start": "2012-02-01"
+          },
+          "value": 76.719,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "3",
+            "label": "2012-03",
+            "start": "2012-03-01"
+          },
+          "value": 77.235,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "4",
+            "label": "2012-04",
+            "start": "2012-04-01"
+          },
+          "value": 78.32,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "5",
+            "label": "2012-05",
+            "start": "2012-05-01"
+          },
+          "value": 78.204,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "6",
+            "label": "2012-06",
+            "start": "2012-06-01"
+          },
+          "value": 78.058,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "7",
+            "label": "2012-07",
+            "start": "2012-07-01"
+          },
+          "value": 77.876,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "8",
+            "label": "2012-08",
+            "start": "2012-08-01"
+          },
+          "value": 78.314,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "9",
+            "label": "2012-09",
+            "start": "2012-09-01"
+          },
+          "value": 79.085,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "10",
+            "label": "2012-10",
+            "start": "2012-10-01"
+          },
+          "value": 79.757,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "11",
+            "label": "2012-11",
+            "start": "2012-11-01"
+          },
+          "value": 79.658,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2012,
+            "code": "12",
+            "label": "2012-12",
+            "start": "2012-12-01"
+          },
+          "value": 79.714,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "1",
+            "label": "2013-01",
+            "start": "2013-01-01"
+          },
+          "value": 78.695,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "2",
+            "label": "2013-02",
+            "start": "2013-02-01"
+          },
+          "value": 78.832,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "3",
+            "label": "2013-03",
+            "start": "2013-03-01"
+          },
+          "value": 79.109,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "4",
+            "label": "2013-04",
+            "start": "2013-04-01"
+          },
+          "value": 79.405,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "5",
+            "label": "2013-05",
+            "start": "2013-05-01"
+          },
+          "value": 79.551,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "6",
+            "label": "2013-06",
+            "start": "2013-06-01"
+          },
+          "value": 79.669,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "7",
+            "label": "2013-07",
+            "start": "2013-07-01"
+          },
+          "value": 79.258,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "8",
+            "label": "2013-08",
+            "start": "2013-08-01"
+          },
+          "value": 79.504,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "9",
+            "label": "2013-09",
+            "start": "2013-09-01"
+          },
+          "value": 79.355,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "10",
+            "label": "2013-10",
+            "start": "2013-10-01"
+          },
+          "value": 79.678,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "11",
+            "label": "2013-11",
+            "start": "2013-11-01"
+          },
+          "value": 79.844,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2013,
+            "code": "12",
+            "label": "2013-12",
+            "start": "2013-12-01"
+          },
+          "value": 79.915,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "1",
+            "label": "2014-01",
+            "start": "2014-01-01"
+          },
+          "value": 78.852,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "2",
+            "label": "2014-02",
+            "start": "2014-02-01"
+          },
+          "value": 78.818,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "3",
+            "label": "2014-03",
+            "start": "2014-03-01"
+          },
+          "value": 78.994,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "4",
+            "label": "2014-04",
+            "start": "2014-04-01"
+          },
+          "value": 79.697,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "5",
+            "label": "2014-05",
+            "start": "2014-05-01"
+          },
+          "value": 79.715,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "6",
+            "label": "2014-06",
+            "start": "2014-06-01"
+          },
+          "value": 79.737,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "7",
+            "label": "2014-07",
+            "start": "2014-07-01"
+          },
+          "value": 78.987,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "8",
+            "label": "2014-08",
+            "start": "2014-08-01"
+          },
+          "value": 79.112,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "9",
+            "label": "2014-09",
+            "start": "2014-09-01"
+          },
+          "value": 79.233,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "10",
+            "label": "2014-10",
+            "start": "2014-10-01"
+          },
+          "value": 79.602,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "11",
+            "label": "2014-11",
+            "start": "2014-11-01"
+          },
+          "value": 79.547,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2014,
+            "code": "12",
+            "label": "2014-12",
+            "start": "2014-12-01"
+          },
+          "value": 79.083,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "1",
+            "label": "2015-01",
+            "start": "2015-01-01"
+          },
+          "value": 77.812,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "2",
+            "label": "2015-02",
+            "start": "2015-02-01"
+          },
+          "value": 77.972,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "3",
+            "label": "2015-03",
+            "start": "2015-03-01"
+          },
+          "value": 78.47,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "4",
+            "label": "2015-04",
+            "start": "2015-04-01"
+          },
+          "value": 79.191,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "5",
+            "label": "2015-05",
+            "start": "2015-05-01"
+          },
+          "value": 79.569,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "6",
+            "label": "2015-06",
+            "start": "2015-06-01"
+          },
+          "value": 79.782,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "7",
+            "label": "2015-07",
+            "start": "2015-07-01"
+          },
+          "value": 79.041,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "8",
+            "label": "2015-08",
+            "start": "2015-08-01"
+          },
+          "value": 78.779,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "9",
+            "label": "2015-09",
+            "start": "2015-09-01"
+          },
+          "value": 78.536,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "10",
+            "label": "2015-10",
+            "start": "2015-10-01"
+          },
+          "value": 79.039,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "11",
+            "label": "2015-11",
+            "start": "2015-11-01"
+          },
+          "value": 79.329,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2015,
+            "code": "12",
+            "label": "2015-12",
+            "start": "2015-12-01"
+          },
+          "value": 79.097,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "1",
+            "label": "2016-01",
+            "start": "2016-01-01"
+          },
+          "value": 77.588,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "2",
+            "label": "2016-02",
+            "start": "2016-02-01"
+          },
+          "value": 77.314,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "3",
+            "label": "2016-03",
+            "start": "2016-03-01"
+          },
+          "value": 77.81,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "4",
+            "label": "2016-04",
+            "start": "2016-04-01"
+          },
+          "value": 78.355,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "5",
+            "label": "2016-05",
+            "start": "2016-05-01"
+          },
+          "value": 78.783,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "6",
+            "label": "2016-06",
+            "start": "2016-06-01"
+          },
+          "value": 79.148,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "7",
+            "label": "2016-07",
+            "start": "2016-07-01"
+          },
+          "value": 78.572,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "8",
+            "label": "2016-08",
+            "start": "2016-08-01"
+          },
+          "value": 78.673,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "9",
+            "label": "2016-09",
+            "start": "2016-09-01"
+          },
+          "value": 78.677,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "10",
+            "label": "2016-10",
+            "start": "2016-10-01"
+          },
+          "value": 79.576,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "11",
+            "label": "2016-11",
+            "start": "2016-11-01"
+          },
+          "value": 79.864,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2016,
+            "code": "12",
+            "label": "2016-12",
+            "start": "2016-12-01"
+          },
+          "value": 80.338,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "1",
+            "label": "2017-01",
+            "start": "2017-01-01"
+          },
+          "value": 79.896,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "2",
+            "label": "2017-02",
+            "start": "2017-02-01"
+          },
+          "value": 79.608,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "3",
+            "label": "2017-03",
+            "start": "2017-03-01"
+          },
+          "value": 79.592,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "4",
+            "label": "2017-04",
+            "start": "2017-04-01"
+          },
+          "value": 80.356,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "5",
+            "label": "2017-05",
+            "start": "2017-05-01"
+          },
+          "value": 80.308,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "6",
+            "label": "2017-06",
+            "start": "2017-06-01"
+          },
+          "value": 80.343,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "7",
+            "label": "2017-07",
+            "start": "2017-07-01"
+          },
+          "value": 79.788,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "8",
+            "label": "2017-08",
+            "start": "2017-08-01"
+          },
+          "value": 79.947,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "9",
+            "label": "2017-09",
+            "start": "2017-09-01"
+          },
+          "value": 80.086,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "10",
+            "label": "2017-10",
+            "start": "2017-10-01"
+          },
+          "value": 80.825,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "11",
+            "label": "2017-11",
+            "start": "2017-11-01"
+          },
+          "value": 81.194,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2017,
+            "code": "12",
+            "label": "2017-12",
+            "start": "2017-12-01"
+          },
+          "value": 81.231,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "1",
+            "label": "2018-01",
+            "start": "2018-01-01"
+          },
+          "value": 80.355,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "2",
+            "label": "2018-02",
+            "start": "2018-02-01"
+          },
+          "value": 80.463,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "3",
+            "label": "2018-03",
+            "start": "2018-03-01"
+          },
+          "value": 80.558,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "4",
+            "label": "2018-04",
+            "start": "2018-04-01"
+          },
+          "value": 81.224,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "5",
+            "label": "2018-05",
+            "start": "2018-05-01"
+          },
+          "value": 81.956,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "6",
+            "label": "2018-06",
+            "start": "2018-06-01"
+          },
+          "value": 82.17,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "7",
+            "label": "2018-07",
+            "start": "2018-07-01"
+          },
+          "value": 81.581,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "8",
+            "label": "2018-08",
+            "start": "2018-08-01"
+          },
+          "value": 81.697,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "9",
+            "label": "2018-09",
+            "start": "2018-09-01"
+          },
+          "value": 81.897,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "10",
+            "label": "2018-10",
+            "start": "2018-10-01"
+          },
+          "value": 82.654,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "11",
+            "label": "2018-11",
+            "start": "2018-11-01"
+          },
+          "value": 82.563,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2018,
+            "code": "12",
+            "label": "2018-12",
+            "start": "2018-12-01"
+          },
+          "value": 82.193,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "1",
+            "label": "2019-01",
+            "start": "2019-01-01"
+          },
+          "value": 81.142,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "2",
+            "label": "2019-02",
+            "start": "2019-02-01"
+          },
+          "value": 81.34,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "3",
+            "label": "2019-03",
+            "start": "2019-03-01"
+          },
+          "value": 81.636,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "4",
+            "label": "2019-04",
+            "start": "2019-04-01"
+          },
+          "value": 82.459,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "5",
+            "label": "2019-05",
+            "start": "2019-05-01"
+          },
+          "value": 82.619,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "6",
+            "label": "2019-06",
+            "start": "2019-06-01"
+          },
+          "value": 82.522,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "7",
+            "label": "2019-07",
+            "start": "2019-07-01"
+          },
+          "value": 82.011,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "8",
+            "label": "2019-08",
+            "start": "2019-08-01"
+          },
+          "value": 81.965,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "9",
+            "label": "2019-09",
+            "start": "2019-09-01"
+          },
+          "value": 81.965,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "10",
+            "label": "2019-10",
+            "start": "2019-10-01"
+          },
+          "value": 82.76,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "11",
+            "label": "2019-11",
+            "start": "2019-11-01"
+          },
+          "value": 82.9,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2019,
+            "code": "12",
+            "label": "2019-12",
+            "start": "2019-12-01"
+          },
+          "value": 82.84,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "1",
+            "label": "2020-01",
+            "start": "2020-01-01"
+          },
+          "value": 82.032,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "2",
+            "label": "2020-02",
+            "start": "2020-02-01"
+          },
+          "value": 81.935,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "3",
+            "label": "2020-03",
+            "start": "2020-03-01"
+          },
+          "value": 81.621,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "4",
+            "label": "2020-04",
+            "start": "2020-04-01"
+          },
+          "value": 81.868,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "5",
+            "label": "2020-05",
+            "start": "2020-05-01"
+          },
+          "value": 81.863,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "6",
+            "label": "2020-06",
+            "start": "2020-06-01"
+          },
+          "value": 82.24,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "7",
+            "label": "2020-07",
+            "start": "2020-07-01"
+          },
+          "value": 81.502,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "8",
+            "label": "2020-08",
+            "start": "2020-08-01"
+          },
+          "value": 81.54,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "9",
+            "label": "2020-09",
+            "start": "2020-09-01"
+          },
+          "value": 81.662,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "10",
+            "label": "2020-10",
+            "start": "2020-10-01"
+          },
+          "value": 82.09,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "11",
+            "label": "2020-11",
+            "start": "2020-11-01"
+          },
+          "value": 82.225,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2020,
+            "code": "12",
+            "label": "2020-12",
+            "start": "2020-12-01"
+          },
+          "value": 82.4,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "1",
+            "label": "2021-01",
+            "start": "2021-01-01"
+          },
+          "value": 82.407,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "2",
+            "label": "2021-02",
+            "start": "2021-02-01"
+          },
+          "value": 81.922,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "3",
+            "label": "2021-03",
+            "start": "2021-03-01"
+          },
+          "value": 82.716,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "4",
+            "label": "2021-04",
+            "start": "2021-04-01"
+          },
+          "value": 83.693,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "5",
+            "label": "2021-05",
+            "start": "2021-05-01"
+          },
+          "value": 84.087,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "6",
+            "label": "2021-06",
+            "start": "2021-06-01"
+          },
+          "value": 84.487,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "7",
+            "label": "2021-07",
+            "start": "2021-07-01"
+          },
+          "value": 83.85,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "8",
+            "label": "2021-08",
+            "start": "2021-08-01"
+          },
+          "value": 84.232,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "9",
+            "label": "2021-09",
+            "start": "2021-09-01"
+          },
+          "value": 84.934,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "10",
+            "label": "2021-10",
+            "start": "2021-10-01"
+          },
+          "value": 86.496,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "11",
+            "label": "2021-11",
+            "start": "2021-11-01"
+          },
+          "value": 86.761,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2021,
+            "code": "12",
+            "label": "2021-12",
+            "start": "2021-12-01"
+          },
+          "value": 87.797,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "1",
+            "label": "2022-01",
+            "start": "2022-01-01"
+          },
+          "value": 87.46,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "2",
+            "label": "2022-02",
+            "start": "2022-02-01"
+          },
+          "value": 88.167,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "3",
+            "label": "2022-03",
+            "start": "2022-03-01"
+          },
+          "value": 90.837,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "4",
+            "label": "2022-04",
+            "start": "2022-04-01"
+          },
+          "value": 90.676,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "5",
+            "label": "2022-05",
+            "start": "2022-05-01"
+          },
+          "value": 91.426,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "6",
+            "label": "2022-06",
+            "start": "2022-06-01"
+          },
+          "value": 93.118,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "7",
+            "label": "2022-07",
+            "start": "2022-07-01"
+          },
+          "value": 92.881,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "8",
+            "label": "2022-08",
+            "start": "2022-08-01"
+          },
+          "value": 93.117,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "9",
+            "label": "2022-09",
+            "start": "2022-09-01"
+          },
+          "value": 92.47,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "10",
+            "label": "2022-10",
+            "start": "2022-10-01"
+          },
+          "value": 92.78,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "11",
+            "label": "2022-11",
+            "start": "2022-11-01"
+          },
+          "value": 92.669,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2022,
+            "code": "12",
+            "label": "2022-12",
+            "start": "2022-12-01"
+          },
+          "value": 92.808,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "1",
+            "label": "2023-01",
+            "start": "2023-01-01"
+          },
+          "value": 92.613,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "2",
+            "label": "2023-02",
+            "start": "2023-02-01"
+          },
+          "value": 93.487,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "3",
+            "label": "2023-03",
+            "start": "2023-03-01"
+          },
+          "value": 93.831,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "4",
+            "label": "2023-04",
+            "start": "2023-04-01"
+          },
+          "value": 94.39,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "5",
+            "label": "2023-05",
+            "start": "2023-05-01"
+          },
+          "value": 94.345,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "6",
+            "label": "2023-06",
+            "start": "2023-06-01"
+          },
+          "value": 94.881,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "7",
+            "label": "2023-07",
+            "start": "2023-07-01"
+          },
+          "value": 95.042,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "8",
+            "label": "2023-08",
+            "start": "2023-08-01"
+          },
+          "value": 95.552,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "9",
+            "label": "2023-09",
+            "start": "2023-09-01"
+          },
+          "value": 95.721,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "10",
+            "label": "2023-10",
+            "start": "2023-10-01"
+          },
+          "value": 95.998,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "11",
+            "label": "2023-11",
+            "start": "2023-11-01"
+          },
+          "value": 95.663,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2023,
+            "code": "12",
+            "label": "2023-12",
+            "start": "2023-12-01"
+          },
+          "value": 95.687,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "1",
+            "label": "2024-01",
+            "start": "2024-01-01"
+          },
+          "value": 95.768,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "2",
+            "label": "2024-02",
+            "start": "2024-02-01"
+          },
+          "value": 96.108,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "3",
+            "label": "2024-03",
+            "start": "2024-03-01"
+          },
+          "value": 96.84,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "4",
+            "label": "2024-04",
+            "start": "2024-04-01"
+          },
+          "value": 97.514,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "5",
+            "label": "2024-05",
+            "start": "2024-05-01"
+          },
+          "value": 97.771,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "6",
+            "label": "2024-06",
+            "start": "2024-06-01"
+          },
+          "value": 98.139,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "7",
+            "label": "2024-07",
+            "start": "2024-07-01"
+          },
+          "value": 97.673,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "8",
+            "label": "2024-08",
+            "start": "2024-08-01"
+          },
+          "value": 97.713,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "9",
+            "label": "2024-09",
+            "start": "2024-09-01"
+          },
+          "value": 97.123,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "10",
+            "label": "2024-10",
+            "start": "2024-10-01"
+          },
+          "value": 97.729,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "11",
+            "label": "2024-11",
+            "start": "2024-11-01"
+          },
+          "value": 97.968,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2024,
+            "code": "12",
+            "label": "2024-12",
+            "start": "2024-12-01"
+          },
+          "value": 98.411,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "1",
+            "label": "2025-01",
+            "start": "2025-01-01"
+          },
+          "value": 98.579,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "2",
+            "label": "2025-02",
+            "start": "2025-02-01"
+          },
+          "value": 98.966,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "3",
+            "label": "2025-03",
+            "start": "2025-03-01"
+          },
+          "value": 99.024,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "4",
+            "label": "2025-04",
+            "start": "2025-04-01"
+          },
+          "value": 99.647,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "5",
+            "label": "2025-05",
+            "start": "2025-05-01"
+          },
+          "value": 99.714,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "6",
+            "label": "2025-06",
+            "start": "2025-06-01"
+          },
+          "value": 100.382,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "7",
+            "label": "2025-07",
+            "start": "2025-07-01"
+          },
+          "value": 100.305,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "8",
+            "label": "2025-08",
+            "start": "2025-08-01"
+          },
+          "value": 100.345,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "9",
+            "label": "2025-09",
+            "start": "2025-09-01"
+          },
+          "value": 100.059,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "10",
+            "label": "2025-10",
+            "start": "2025-10-01"
+          },
+          "value": 100.748,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "11",
+            "label": "2025-11",
+            "start": "2025-11-01"
+          },
+          "value": 100.943,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2025,
+            "code": "12",
+            "label": "2025-12",
+            "start": "2025-12-01"
+          },
+          "value": 101.289,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "1",
+            "label": "2026-01",
+            "start": "2026-01-01"
+          },
+          "value": 100.836,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "2",
+            "label": "2026-02",
+            "start": "2026-02-01"
+          },
+          "value": 101.261,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "3",
+            "label": "2026-03",
+            "start": "2026-03-01"
+          },
+          "value": 102.44,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "4",
+            "label": "2026-04",
+            "start": "2026-04-01"
+          },
+          "value": 102.883,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "5",
+            "label": "2026-05",
+            "start": "2026-05-01"
+          },
+          "value": 102.951,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "6",
+            "label": "2026-06",
+            "start": "2026-06-01"
+          },
+          "value": 103.598,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "7",
+            "label": "2026-07",
+            "start": "2026-07-01"
+          },
+          "value": 103.899,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "8",
+            "label": "2026-08",
+            "start": "2026-08-01"
+          },
+          "value": 104.638,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "9",
+            "label": "2026-09",
+            "start": "2026-09-01"
+          },
+          "value": 104.978,
+          "status": "observed"
+        },
+        {
+          "period": {
+            "year": 2026,
+            "code": "10",
+            "label": "2026-10",
+            "start": "2026-10-01"
+          },
+          "value": 105.651,
+          "status": "observed"
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "SOURCE_LIMITATION",
+      "severity": "warning",
+      "message": "La tabla se anuncia desde 1961, pero la serie servida por la API comienza en 2002-01 (cambio de base). No comparar con series anteriores sin comprobar el enlace."
+    }
+  ],
+  "provenance": {
+    "sourceId": "ine",
+    "tableId": "24077",
+    "seriesIds": [
+      "IPC290751"
+    ],
+    "sourceUrl": "https://www.ine.es/jaxiT3/Datos.htm?t=24077",
+    "retrievedAt": "2026-12-10T20:24:47.034114Z",
+    "adapterVersion": "0.1.0-pr0",
+    "datasetVersion": "e3665d03ddcb17edfb5c1ac68e28c7585bbd7839c4bb53bc72a9454da7ff7993"
+  },
+  "citation": {
+    "plain": "Instituto Nacional de Estadística. Índice general nacional. Series desde enero de 1961. Tabla 24077. Consultado el 2026-12-10.",
+    "url": "https://www.ine.es/jaxiT3/Datos.htm?t=24077",
+    "sourceUrl": "https://www.ine.es/jaxiT3/Datos.htm?t=24077",
+    "accessedAt": "2026-12-10T20:24:47.034114Z"
+  },
+  "attribution": {
+    "licenseId": "cc-by-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "text": "Fuente: Instituto Nacional de Estadística (INE) — Índice de Precios de Consumo (IPC). Datos extraídos el 10/12/2026 y reutilizados bajo licencia CC BY 4.0. El INE no avala ni es responsable del análisis derivado.",
+    "required": true
+  },
+  "cache": {
+    "hit": false,
+    "ageSeconds": 0,
+    "ttlSeconds": 86400
+  },
+  "limits": {
+    "rowsReturned": 298,
+    "rowsAvailable": 298,
+    "truncated": false
+  }
+}

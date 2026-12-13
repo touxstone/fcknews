@@ -1,0 +1,13 @@
+# syntax=docker/dockerfile:1
+FROM node:24-slim
+
+WORKDIR /repo
+RUN corepack enable && corepack prepare pnpm@10.34.10 --activate
+
+COPY . .
+RUN pnpm install --frozen-lockfile
+RUN pnpm --filter @fcknews/contract build && pnpm --filter @fcknews/api build
+
+ENV NODE_ENV=production
+EXPOSE 3000
+CMD ["node", "apps/api/dist/server.js"]

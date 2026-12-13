@@ -1,0 +1,6 @@
+packages:
+  - apps/*
+  - packages/*
+storeDir: /tmp/pnpm-store
+onlyBuiltDependencies:
+  - esbuild

@@ -1,0 +1,37 @@
+name: Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Entorno de destino
+        type: choice
+        options: [staging, prod]
+        default: staging
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ inputs.environment }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        component: [api, web]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: superfly/flyctl-actions/setup-flyctl@master
+      - name: Deploy ${{ matrix.component }} (${{ inputs.environment }})
+        run: >
+          flyctl deploy --remote-only --ha=false
+          -c fly.${{ matrix.component }}.toml
+          -a fcknews-${{ matrix.component }}-${{ inputs.environment }}
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}

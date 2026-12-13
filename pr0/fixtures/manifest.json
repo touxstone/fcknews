@@ -1,0 +1,166 @@
+{
+  "recordedAt": "2026-12-10T20:24:47.034114Z",
+  "baseUrl": "https://servicios.ine.es/wstempus/js/ES/",
+  "entries": {
+    "UNIDADES": {
+      "request": "UNIDADES",
+      "file": "raw/UNIDADES.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/UNIDADES",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 19819,
+      "sha256": "ae6988892bad98952e75c5c959d95ffba74030687ebd1acbd501881235cb06a4"
+    },
+    "ESCALAS": {
+      "request": "ESCALAS",
+      "file": "raw/ESCALAS.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/ESCALAS",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 2757,
+      "sha256": "e7e560879f7c220c210f6055f12832d4ae3e7dab8e37c126377c168074beb830"
+    },
+    "TABLAS_OPERACION/IPC?det=2": {
+      "request": "TABLAS_OPERACION/IPC?det=2",
+      "file": "raw/TABLAS_OPERACION_IPC_det_2.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IPC?det=2",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 148543,
+      "sha256": "e7ef25dca4858f2ec3d77faac02fd4d4e2681c4e7bbfa6f1c215114384ca884a"
+    },
+    "SERIES_TABLA/24077": {
+      "request": "SERIES_TABLA/24077",
+      "file": "raw/SERIES_TABLA_24077.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/jsCache/ES/SERIES_TABLA/24077",
+      "redirects": 1,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 216,
+      "sha256": "e0eec56e4b1053f559fc3369422e2e212229f4d9c99909fe8b3ca7963441ac97"
+    },
+    "SERIES_TABLA/24078": {
+      "request": "SERIES_TABLA/24078",
+      "file": "raw/SERIES_TABLA_24078.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/jsCache/ES/SERIES_TABLA/24078",
+      "redirects": 1,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 4381,
+      "sha256": "08a93ae0421237e8778192d489e5eaf7d015ce64f6de097de822b4f6a0dad359"
+    },
+    "SERIES_TABLA/76141": {
+      "request": "SERIES_TABLA/76141",
+      "file": "raw/SERIES_TABLA_76141.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/jsCache/ES/SERIES_TABLA/76141",
+      "redirects": 1,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 723998,
+      "sha256": "3658904e24a88771b8ef68ea309a17e1519e7414e6a72c102c9addaa55418ed8"
+    },
+    "DATOS_TABLA/24077": {
+      "request": "DATOS_TABLA/24077",
+      "file": "raw/DATOS_TABLA_24077.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/jsCache/ES/DATOS_TABLA/24077",
+      "redirects": 1,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 31163,
+      "sha256": "8c87a09c830d2606424e1d56d0426c5aada138b35162f3b5b5bbab200910d89f"
+    },
+    "DATOS_TABLA/24077?tip=A": {
+      "request": "DATOS_TABLA/24077?tip=A",
+      "file": "raw/DATOS_TABLA_24077_tip_A.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/jsCache/ES/DATOS_TABLA/24077?tip=A",
+      "redirects": 1,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 35866,
+      "sha256": "6643143f4e5b232e5673643a5e1241b768ea52de93662779701ce021ef4b4292"
+    },
+    "DATOS_TABLA/24078?nult=1": {
+      "request": "DATOS_TABLA/24078?nult=1",
+      "file": "raw/DATOS_TABLA_24078_nult_1.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/24078?nult=1",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 2381,
+      "sha256": "4b54ed6455f12188a5434be1b8a9d9a8b9c0328d3a9d9b727e113771efe731da"
+    },
+    "DATOS_SERIE/IPC290751?nult=100000&tip=M": {
+      "request": "DATOS_SERIE/IPC290751?nult=100000&tip=M",
+      "file": "raw/DATOS_SERIE_IPC290751_nult_100000_tip_M.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC290751?nult=100000&tip=M",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 31383,
+      "sha256": "7d9551070ab3fffee4b8b053738ba3438ba9d45636767aa2a6b67268488395c3"
+    },
+    "DATOS_SERIE/IPC293660?nult=100000&tip=M": {
+      "request": "DATOS_SERIE/IPC293660?nult=100000&tip=M",
+      "file": "raw/DATOS_SERIE_IPC293660_nult_100000_tip_M.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC293660?nult=100000&tip=M",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 31394,
+      "sha256": "6ee46d93e5bbab59f91923b5c099ac9e39283fcf5f77a407b5cfffd8cdad92e5"
+    },
+    "DATOS_SERIE/IPC294108?nult=100000&tip=M": {
+      "request": "DATOS_SERIE/IPC294108?nult=100000&tip=M",
+      "file": "raw/DATOS_SERIE_IPC294108_nult_100000_tip_M.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC294108?nult=100000&tip=M",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 31379,
+      "sha256": "8d17c08e9c274051e06507f5b1ab005d51ffbb5d6a220379d7bd791c1e9b3471"
+    },
+    "DATOS_SERIE/IPC294332?nult=100000&tip=M": {
+      "request": "DATOS_SERIE/IPC294332?nult=100000&tip=M",
+      "file": "raw/DATOS_SERIE_IPC294332_nult_100000_tip_M.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC294332?nult=100000&tip=M",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 31402,
+      "sha256": "bd2dbb03aaf05fcfd0e6325946efb5a74bfb793b10cc0c6c0da2a45f57cb84ad"
+    },
+    "DATOS_SERIE/IPC305800?nult=100000&tip=M": {
+      "request": "DATOS_SERIE/IPC305800?nult=100000&tip=M",
+      "file": "raw/DATOS_SERIE_IPC305800_nult_100000_tip_M.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC305800?nult=100000&tip=M",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 31382,
+      "sha256": "ad554314d93b3f240355020fed848cca2252138fa0359c6adb193ea25d64c94d"
+    },
+    "DATOS_SERIE/IPC305856?nult=100000&tip=M": {
+      "request": "DATOS_SERIE/IPC305856?nult=100000&tip=M",
+      "file": "raw/DATOS_SERIE_IPC305856_nult_100000_tip_M.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC305856?nult=100000&tip=M",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 31403,
+      "sha256": "721ecdf7811193eb63400d3a6b25a9c28695848c3e8b8cdd30e187ad81755dd5"
+    },
+    "DATOS_SERIE/IPC307256?nult=100000&tip=M": {
+      "request": "DATOS_SERIE/IPC307256?nult=100000&tip=M",
+      "file": "raw/DATOS_SERIE_IPC307256_nult_100000_tip_M.json",
+      "status": 200,
+      "finalUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC307256?nult=100000&tip=M",
+      "redirects": 0,
+      "contentType": "application/json;charset=UTF-8",
+      "bytes": 31373,
+      "sha256": "6d59fc23b0a2c2606794cac8b248c321736c6f2f9956dadeb93b3736ea7643d9"
+    }
+  }
+}
